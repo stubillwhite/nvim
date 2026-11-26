@@ -189,6 +189,7 @@ vim.g.ale_fixers = {
 
 vim.g.ale_linters = {
     python = { 'ruff', 'mypy' },
+    java = { 'javac' },
 }
 
 -- neovim/nvim-lspconfig            {{{3
